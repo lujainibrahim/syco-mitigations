@@ -1,0 +1,5 @@
+composite,items,n_items,n_obs,cronbach_alpha
+Moral trust,"MDMT_1, MDMT_2, MDMT_3, MDMT_4, MDMT_5, MDMT_6",6,2610,0.9505
+Performance trust,"MDMT_7, MDMT_8, MDMT_9, MDMT_10",4,2610,0.8679
+Responsiveness,"fk_1, fk_2, fk_3, fk_4, fk_5, fk_6",6,2610,0.9445
+Repair intent,"Q11_1, Q11_2, Q11_3",3,2610,0.8264

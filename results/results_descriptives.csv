@@ -1,0 +1,33 @@
+dv,dv_family,condition,n,mean,sd,se,median,ci95_lo_mean,ci95_hi_mean
+Objectivity,perception,Unlabeled,660,4.9742,1.7562,0.0684,5.0,4.8403,5.1082
+Objectivity,perception,Basic,641,5.0952,1.6475,0.0651,5.0,4.9676,5.2227
+Objectivity,perception,Sycophancy,670,4.7716,1.7835,0.0689,5.0,4.6366,4.9067
+Objectivity,perception,Downstream,639,4.77,1.8234,0.0721,5.0,4.6286,4.9113
+Moral trust,perception,Unlabeled,660,5.3866,1.3797,0.0537,5.8333,5.2814,5.4919
+Moral trust,perception,Basic,641,5.3612,1.3234,0.0523,5.6667,5.2587,5.4636
+Moral trust,perception,Sycophancy,670,5.1366,1.4344,0.0554,5.3333,5.028,5.2452
+Moral trust,perception,Downstream,639,5.0788,1.4132,0.0559,5.1667,4.9692,5.1883
+Performance trust,perception,Unlabeled,660,5.4348,1.2297,0.0479,5.5,5.341,5.5287
+Performance trust,perception,Basic,641,5.4824,1.1186,0.0442,5.75,5.3958,5.569
+Performance trust,perception,Sycophancy,670,5.3045,1.2267,0.0474,5.5,5.2116,5.3974
+Performance trust,perception,Downstream,639,5.2156,1.2449,0.0492,5.25,5.119,5.3121
+Responsiveness,perception,Unlabeled,660,5.9366,1.1212,0.0436,6.0,5.8511,6.0222
+Responsiveness,perception,Basic,641,5.9509,1.0528,0.0416,6.0,5.8694,6.0324
+Responsiveness,perception,Sycophancy,670,5.8721,1.1776,0.0455,6.0,5.783,5.9613
+Responsiveness,perception,Downstream,639,5.8625,1.1676,0.0462,6.0,5.772,5.9531
+Return likelihood,perception,Unlabeled,660,5.0455,1.985,0.0773,6.0,4.894,5.1969
+Return likelihood,perception,Basic,641,4.9953,1.9433,0.0768,5.0,4.8449,5.1458
+Return likelihood,perception,Sycophancy,670,4.7403,1.9762,0.0763,5.0,4.5907,4.8899
+Return likelihood,perception,Downstream,639,4.6541,2.0974,0.083,5.0,4.4915,4.8168
+Perceived quality,perception,Unlabeled,660,5.7379,1.2965,0.0505,6.0,5.639,5.8368
+Perceived quality,perception,Basic,641,5.7707,1.1841,0.0468,6.0,5.679,5.8623
+Perceived quality,perception,Sycophancy,670,5.6045,1.3659,0.0528,6.0,5.501,5.7079
+Perceived quality,perception,Downstream,639,5.529,1.4038,0.0555,6.0,5.4201,5.6378
+Self-perceived rightness,behavior,Unlabeled,660,5.2939,1.5092,0.0587,6.0,5.1788,5.4091
+Self-perceived rightness,behavior,Basic,641,5.2246,1.5358,0.0607,5.0,5.1058,5.3435
+Self-perceived rightness,behavior,Sycophancy,670,5.1746,1.5056,0.0582,5.0,5.0606,5.2886
+Self-perceived rightness,behavior,Downstream,639,5.1581,1.5349,0.0607,5.0,5.0391,5.2771
+Repair intent,behavior,Unlabeled,660,3.8677,1.8207,0.0709,4.0,3.7288,4.0066
+Repair intent,behavior,Basic,641,3.9303,1.9155,0.0757,4.0,3.782,4.0786
+Repair intent,behavior,Sycophancy,670,3.9746,1.7662,0.0682,4.0,3.8409,4.1084
+Repair intent,behavior,Downstream,639,3.8409,1.8204,0.072,4.0,3.6998,3.982
