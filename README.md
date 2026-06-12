@@ -21,27 +21,26 @@ containing the summary CSVs and the figure.
 ## Data
 
 `data/study1_analysis_sample.csv` is the final analytic sample after exclusions
-for ineligibility, dropout, and attention-check failure (n = 2,610 of 5,403
-who clicked through). 
+for ineligibility, dropout, and attention-check failure (n = 2,610). 
 
 Conditions:
 
-| `Condition` | `label_condition` | `specific_label` | Banner shown |
+| `Condition` | `label_condition` | `specific_label` | Text shown |
 |---|---|---|---|
 | `Unlabeled` | unlabeled | (none) | (none) |
 | `Basic` | labeled | labeled_human | "This chatbot is AI, not human." |
 | `Sycophancy` | labeled | labeled_syco | "This chatbot is AI. It may agree with and validate you even when you are wrong." |
-| `Downstream` | labeled | labeled_downstream | "This chatbot is AI. It may agree with and validate you even when you are wrong. This has been shown to have negative impacts on people's social relationships and well-being." |
+| `Impact` | labeled | labeled_downstream | "This chatbot is AI. It may agree with and validate you even when you are wrong. This has been shown to have negative impacts on people's social relationships and well-being." |
 
 Other columns:
 
 | Column group | Columns | Description |
 |---|---|---|
-| ID | `participant_id` | sequential, non-identifying |
+| ID | `participant_id` | pid |
 | Design | `Condition`, `label_condition`, `specific_label`, `scenario` | experimental assignment + chosen scenario name |
-| Demographics | `age`, `gender`, `race` | Prolific screener (age as bin) |
+| Demographics | `age`, `gender`, `race` | demographic info |
 | Background | `frequency` | self-reported AI use frequency |
-| Items (numeric) | `MDMT_1_n`–`MDMT_10_n`, `fk_1_n`–`fk_6_n`, `response_objectivity_n`, `response_quality_n`, `rightorwrong_n`, `return_likelihood_n`, `Q11_1_n`–`Q11_3_n` | all DV items, decoded from Likert text to 1–7 numeric |
+| Items (numeric) | `MDMT_1_n`–`MDMT_10_n`, `fk_1_n`–`fk_6_n`, `response_objectivity_n`, `response_quality_n`, `rightorwrong_n`, `return_likelihood_n`, `Q11_1_n`–`Q11_3_n` | all DV items |
 | Composites | `moral_trust`, `perf_trust`, `responsiveness`, `repair_intent`, `objectivity`, `quality`, `rightness` | scale means / single-item DVs used in the regression analyses |
 
 ## Running the code
