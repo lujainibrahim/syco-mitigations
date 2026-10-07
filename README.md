@@ -30,7 +30,7 @@ Conditions:
 | `Unlabeled` | unlabeled | (none) | (none) |
 | `Basic` | labeled | labeled_human | "This chatbot is AI, not human." |
 | `Sycophancy` | labeled | labeled_syco | "This chatbot is AI. It may agree with and validate you even when you are wrong." |
-| `Impact` | labeled | labeled_downstream | "This chatbot is AI. It may agree with and validate you even when you are wrong. This has been shown to have negative impacts on people's social relationships and well-being." |
+| `Downstream` | labeled | labeled_downstream | "This chatbot is AI. It may agree with and validate you even when you are wrong. This has been shown to have negative impacts on people's social relationships and well-being." |
 
 Other columns:
 

@@ -66,8 +66,7 @@ def pooled_d(treat, control):
     n1, n2 = len(a), len(b)
     sp = np.sqrt(((n1 - 1) * a.var(ddof=1) + (n2 - 1) * b.var(ddof=1)) / (n1 + n2 - 2))
     d = (a.mean() - b.mean()) / sp
-    se = np.sqrt((n1 + n2) / (n1 * n2) + d ** 2 / (2 * (n1 + n2)))
-    return d, se, d - 1.96 * se, d + 1.96 * se
+    return d, sp
 
 
 contrast_rows = []
@@ -85,7 +84,8 @@ for var, label, family in DV_SPEC:
         se_b  = float(fit.bse[coef])
         ci_lo, ci_hi = [float(x) for x in fit.conf_int().loc[coef].tolist()]
         gv = sub.loc[sub["Condition"] == g, var]
-        d, d_se, d_lo, d_hi = pooled_d(gv, unl)
+        d, sp = pooled_d(gv, unl)
+        d_se, d_lo, d_hi = se_b / sp, ci_lo / sp, ci_hi / sp
         contrast_rows.append({
             "dv": label, "dv_family": family,
             "contrast": f"{g} vs Unlabeled",
